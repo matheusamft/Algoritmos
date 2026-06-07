@@ -1,0 +1,42 @@
+# =========================
+# CLion / JetBrains
+# =========================
+.idea/
+cmake-build-*/
+
+# =========================
+# CMake
+# =========================
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+Makefile
+
+# =========================
+# Compilados
+# =========================
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.lib
+
+# =========================
+# Debug / Logs
+# =========================
+*.log
+*.dSYM/
+core
+
+# =========================
+# Sistema operacional
+# =========================
+.DS_Store
+Thumbs.db
+/CMakeLists.txt
+/modulo_1/controleFinanceiro
